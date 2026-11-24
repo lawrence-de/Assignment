@@ -72,6 +72,12 @@ nav a {
 nav a {
     font-size: 1em;
 }
+header h1 {
+    font-size: 1.3em;
+}
+header img {
+    width: 90px;
+}
 }
 
 /* Navigation menu mouse-over effects */
@@ -103,8 +109,8 @@ table {
     margin: 20px auto;
 }
 
-/* Visual mouse-over effect on the pricing table */
-tbody td:hover {
+/* Visual mouse-over effect on the pricing table & hours list */
+tbody td:hover, section ul li:hover {
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 
@@ -116,6 +122,7 @@ th, td {
 
 /* Footer text centered and smaller */
 footer {
+    margin-top: 30px;
     text-align: center;
     font-size: .8em;
 }
@@ -154,4 +161,49 @@ footer {
 /* Center contact details */
 .contact-info {
     text-align: center;
+}
+
+/* Center contact form */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Labels on their own line */
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+/* Radio button label formatting */
+fieldset label {
+    display: inline;
+}
+
+/* Width & space above radio button */
+fieldset {
+    margin-top: 10px;
+    display: inline-block;
+}
+
+/* Responsive form for mobile */
+input, select, textarea {
+    max-width: 100%;
+}
+
+/* Space above form buttons */
+input[type="submit"], input[type="reset"] {
+    margin-top: 10px;
+}
+
+/* Custom bullet */
+ul {
+    list-style-image: url("../images/logo_bullet.png");
+}
+
+/* Center hours list */
+section ol {
+    line-height: 1.6;
+    width: fit-content;
+    margin: 20px auto;
 }

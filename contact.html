@@ -38,9 +38,40 @@
         Email: <a href="mailto:annietherapeuticmassage725@gmail.com">annietherapeuticmassage725@gmail.com</a>
       </p>
     </section>
-  </main>
 
-  <br>
+  <!-- Send a message -->
+    <section>
+      <h2>Send a Message</h2>
+      <form action="https://webdevbasics.net/scripts/demo.php" method="post">
+        <label for="clientname">Name:</label>
+        <input type="text" name="clientname" id="clientname" required>
+        <label for="clientemail">E-Mail:</label>
+        <input type="email" name="clientemail" id="clientemail" required>
+        <label for="clientphone">Phone:</label>
+        <input type="tel" name="clientphone" id="clientphone" placeholder="617-555-0199" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+        <fieldset>
+          <legend>Preferred Contact Method:</legend>
+          <input type="radio" name="contactmethod" id="contactphone" value="Phone" required>
+          <label for="contactphone">Phone</label>
+          <input type="radio" name="contactmethod" id="contactemail" value="Email">
+          <label for="contactemail">E-mail</label>
+        </fieldset>
+        <label for="sessionlocation">Session Location:</label>
+        <select name="sessionlocation" id="sessionlocation">
+          <option value="clientlocation">Travel to your location</option>
+          <option value="therapisthome">At Annie's home studio</option>
+          <option value="notsure">Not sure yet</option>
+        </select>
+        <label for="preferreddate">Preferred Date:</label>
+        <input type="date" name="preferreddate" id="preferreddate">
+        <label for="clientmessage">Message to Annie:</label>
+        <textarea name="clientmessage" id="clientmessage" rows="5" cols="40" placeholder="Questions, or anything you'd like Annie to know" required></textarea>
+        <input type="submit" value="Send Message">
+        <input type="reset" value="Clear">
+      </form>
+    </section>
+
+  </main>
 
   <!-- Copyright footer -->
   <footer>
