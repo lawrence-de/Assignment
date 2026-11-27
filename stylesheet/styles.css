@@ -197,7 +197,7 @@ input[type="submit"], input[type="reset"] {
 }
 
 /* Custom bullet */
-ul {
+section ul {
     list-style-image: url("../images/logo_bullet.png");
 }
 
