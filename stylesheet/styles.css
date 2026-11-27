@@ -207,3 +207,8 @@ section ol {
     width: fit-content;
     margin: 20px auto;
 }
+
+/* Space between hours lines to match pricing rows */
+section ul li {
+    padding: 8px 0;
+}
