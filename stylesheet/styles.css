@@ -1,5 +1,7 @@
 /* Overall page styling: background color, text color, font */
 body {
+    max-width: 70%;
+    margin: 0 auto;
     background-color: #faf7f2;
     color: #3a3a3a;
     font-family: Georgia, "Times New Roman", serif;
