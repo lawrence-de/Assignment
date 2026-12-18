@@ -1,10 +1,10 @@
-/* Overall page styling: background color, text color, font */
+/* Overall page styling: background color, text color, font, centered, width */
 body {
-    max-width: 70%;
-    margin: 0 auto;
     background-color: #faf7f2;
     color: #3a3a3a;
     font-family: Georgia, "Times New Roman", serif;
+    max-width: 75%;
+    margin: 0 auto;
 }   
 
 /* Banner photo darkened slightly */
@@ -52,7 +52,7 @@ nav ul {
     list-style-type: none;
 }
 
-/* Inline navigation links instead of verticle */
+/* Inline navigation links instead of vertical */
 nav li {
     display: inline;
     margin-right: 30px;

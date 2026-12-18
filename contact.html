@@ -5,6 +5,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="stylesheet/styles.css" rel="stylesheet">
+<script>
+  function validateform() {
+    
+    // Capitalize first name, last name, city
+    var firstname = document.forms[0].firstname.value;
+    var capitalizedfirstname = firstname.charAt(0).toUpperCase() + firstname.slice(1);
+    document.forms[0].firstname.value = capitalizedfirstname;
+    var lastname = document.forms[0].lastname.value;
+    var capitalizedlastname = lastname.charAt(0).toUpperCase() + lastname.slice(1);
+    document.forms[0].lastname.value = capitalizedlastname;
+    var city = document.forms[0].city.value;
+    var capitalizedcity = city.charAt(0).toUpperCase() + city.slice(1);
+    document.forms[0].city.value = capitalizedcity;
+    
+    // Check for a 5-digit zip code
+    var zip = document.forms[0].zip.value;
+    if (zip.length != 5) {
+      alert("Please enter a valid 5-digit zip code.");
+      return false;
+    }
+    if (isNaN(zip)) {
+      alert("Please enter a valid 5-digit zip code.");
+      return false;
+    }
+    
+    // Check e-mail for @ and period
+    var clientemail = document.forms[0].clientemail.value;
+    if (clientemail.indexOf("@") == -1) {
+      alert("Please enter a valid email address.");
+      return false;
+    }
+    if (clientemail.indexOf(".") == -1) {
+      alert("Please enter a valid email address.");
+      return false;
+    }
+    return true;
+  }
+</script>
 </head>
 
 <body>
@@ -33,22 +71,24 @@
         Contact
       </h2>
       <p class="contact-info">
-        Phone: (617) 555-0199
+        Phone: (617) 939-5447
         <br>
-        Email: <a href="mailto:annietherapeuticmassage725@gmail.com">annietherapeuticmassage725@gmail.com</a>
+        Email: <a href="mailto:alawrence128@gmail.com">alawrence128@gmail.com</a>
       </p>
     </section>
 
   <!-- Send a message -->
     <section>
       <h2>Send a Message</h2>
-      <form action="https://webdevbasics.net/scripts/demo.php" method="post">
-        <label for="clientname">Name:</label>
-        <input type="text" name="clientname" id="clientname" required>
+      <form action="https://webdevbasics.net/scripts/demo.php" method="post" onsubmit="return validateform();">
+        <label for="firstname">First Name:</label><input type="text" name="firstname" id="firstname" required>
+        <label for="lastname">Last Name:</label><input type="text" name="lastname" id="lastname" required>
         <label for="clientemail">E-Mail:</label>
         <input type="email" name="clientemail" id="clientemail" required>
         <label for="clientphone">Phone:</label>
         <input type="tel" name="clientphone" id="clientphone" placeholder="617-555-0199" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+        <label for="city">City:</label><input type="text" name="city" id="city" required>
+        <label for="zip">Zip Code:</label><input type="text" name="zip" id="zip" required>
         <fieldset>
           <legend>Preferred Contact Method:</legend>
           <input type="radio" name="contactmethod" id="contactphone" value="Phone" required>
